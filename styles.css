@@ -371,6 +371,23 @@ h1 .grad {
   background: color-mix(in srgb, var(--brand) 12%, transparent);
 }
 
+.card-link { text-decoration: none; }
+.card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.card-link:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.cards-heading {
+  margin: 48px 0 18px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.cards-heading:first-of-type { margin-top: 0; }
+
 /* Contact */
 .contact-inner { max-width: 760px; }
 .contact-card {

@@ -1,7 +1,7 @@
 # Sonatris Limited
 
 Marketing website for **Sonatris Limited**, a software development studio
-building mobile applications (including TOEIC Coach).
+building mobile applications (17 apps live on Google Play).
 
 ## Contents
 
