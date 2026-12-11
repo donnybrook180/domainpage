@@ -1,7 +1,7 @@
 # Sonatris Limited
 
 Marketing website for **Sonatris Limited**, a software development studio
-building mobile applications (17 apps live on Google Play).
+building mobile applications (18 apps live on Google Play).
 
 ## Contents
 
