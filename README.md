@@ -10,7 +10,7 @@ building mobile applications (18 apps live on Google Play).
 | `index.html` | Landing page |
 | `privacy.html` | Privacy policy for Sonatris Limited apps |
 | `styles.css` | Site styling (responsive, light/dark) |
-| `app-ads.txt` | Authorized ad-seller declarations for AdMob |
+| `app-ads.txt` | Authorized ad-seller declarations for AdMob and Appodeal |
 
 ## Running locally
 
